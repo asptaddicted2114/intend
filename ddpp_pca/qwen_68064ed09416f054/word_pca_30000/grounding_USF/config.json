@@ -1,0 +1,50 @@
+{
+  "source": "USF",
+  "source_file": "usf.txt",
+  "association_sha": "bb4f1823167c4e586766543a1bc316712d806875d94ced3a526674857157611f",
+  "norms_sha": "445d363fb1f9f3e50b86d88e2f46cdc9a22b5dd8a713ce4e7be2a773d57f43c5",
+  "cache": "9299262c6a34a224606ec324039010add5cf4854a3a0b5afbd46e413063eb030",
+  "seed": 42,
+  "horizon": 20,
+  "permutations": 99,
+  "neighbors": 12,
+  "temperature": 0.08,
+  "anchors": {
+    "Auditory": [
+      "noise",
+      "sound",
+      "loud",
+      "whisper"
+    ],
+    "Gustatory": [
+      "flavor",
+      "taste",
+      "sugar",
+      "delicious"
+    ],
+    "Haptic": [
+      "touch",
+      "smooth",
+      "hard",
+      "soft"
+    ],
+    "Interoceptive": [
+      "nausea",
+      "thirsty",
+      "hungry",
+      "thirst"
+    ],
+    "Olfactory": [
+      "perfume",
+      "aroma",
+      "smell",
+      "fragrance"
+    ],
+    "Visual": [
+      "sight",
+      "color",
+      "bright",
+      "dark"
+    ]
+  }
+}

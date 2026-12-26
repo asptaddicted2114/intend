@@ -1,0 +1,28 @@
+{
+  "backend": "qwen",
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "max_tokens": 256,
+  "seed": 42,
+  "fit": 10190,
+  "check": 1142,
+  "schema": 1,
+  "source": {
+    "test": "e8202c3d4b11008a13061b15c4d8ce1f6d05baa9104a9c1f5caa5450134522fa",
+    "dev": "afbdee92c9ab372f599c605609676fceba517f83286d58555f0404f4364b5bfa",
+    "train": "62d4442c7412dec670d508a42fef6f0d0e7b2eec04f101ea552b8151659dc514"
+  },
+  "rounds": 99,
+  "shuffle_groups": 1000,
+  "observed_share": 0.33596117545658744,
+  "shuffle_mean": 0.19997590475480204,
+  "upper_tail": 0.01,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.10.0",
+    "torch": "2.16.0",
+    "transformers": "4.57.6"
+  }
+}

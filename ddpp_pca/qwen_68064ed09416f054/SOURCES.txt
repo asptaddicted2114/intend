@@ -1,0 +1,13 @@
+Lancaster Sensorimotor Norms (Lynott, Connell, Brysbaert, Brand & Carney, 2020)
+https://www.lancaster.ac.uk/psychology/lsnorms/
+https://osf.io/48wsc/
+Original data file (local filename lancaster.csv)
+https://osf.io/download/48wsc/
+
+University of South Florida Free Association Norms (Nelson, McEvoy & Schreiber, 1998)
+https://web.usf.edu/FreeAssociation/
+Source text mirror (local filename usf.txt)
+https://github.com/teonbrooks/free_association
+https://raw.githubusercontent.com/teonbrooks/free_association/master/free/free_association.txt
+
+The two input files are unchanged. Please cite the original datasets if you use them in a report.
